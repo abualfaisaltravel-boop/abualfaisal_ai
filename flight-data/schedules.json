@@ -1,39 +1,25 @@
 {
-  "updatedOn": "2026-12-04",
-  "retrievedAt": "2026-12-04T23:57:08+03:00",
-  "validUntil": "2026-12-05T17:57:08+03:00",
+  "updatedOn": "2026-12-05",
+  "retrievedAt": "2026-12-05T10:57:02+03:00",
+  "validUntil": "2026-12-06T04:57:02+03:00",
   "sourceStatus": {
     "aden": {
       "state": "ok",
-      "routesChecked": 2,
+      "routesChecked": 3,
       "errors": [
         "ADE-CAI: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx",
         "ADE-DMM: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx",
         "ADE-AMM: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx",
         "JED-ADE: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx",
-        "CAI-ADE: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx",
-        "DMM-ADE: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx"
+        "CAI-ADE: HTTPError 404 Client Error: Not Found for url: https://customer3.videcom.com/404.html?aspx"
       ]
     },
     "yemenia": {
       "state": "unavailable",
-      "error": "522 Server Error: <none> for url: https://yemenia.com/ar/flights-schedule"
+      "error": "523 Server Error: <none> for url: https://yemenia.com/ar/flights-schedule"
     }
   },
   "schedules": [
-    {
-      "carrier": "aden",
-      "from": "ADE",
-      "to": "JED",
-      "date": "2026-12-04",
-      "flightNo": "DH0200",
-      "departure": "11:00",
-      "arrival": "13:00",
-      "stops": 0,
-      "arrivalNextDay": false,
-      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
-      "sourceUrl": "https://fly-aden.com/"
-    },
     {
       "carrier": "aden",
       "from": "ADE",
@@ -62,6 +48,19 @@
     },
     {
       "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-06",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
       "from": "ADE",
       "to": "JED",
       "date": "2026-12-07",
@@ -83,6 +82,19 @@
       "arrival": "12:00",
       "stops": 0,
       "arrivalNextDay": false,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-10",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
       "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
       "sourceUrl": "https://fly-aden.com/"
     },
@@ -127,6 +139,19 @@
     },
     {
       "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-13",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
       "from": "ADE",
       "to": "JED",
       "date": "2026-12-14",
@@ -148,6 +173,19 @@
       "arrival": "12:00",
       "stops": 0,
       "arrivalNextDay": false,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-17",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
       "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
       "sourceUrl": "https://fly-aden.com/"
     },
@@ -192,6 +230,19 @@
     },
     {
       "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-20",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
       "from": "ADE",
       "to": "JED",
       "date": "2026-12-21",
@@ -218,12 +269,38 @@
     },
     {
       "carrier": "aden",
+      "from": "DMM",
+      "to": "ADE",
+      "date": "2026-12-24",
+      "flightNo": "DH0211",
+      "departure": "23:45",
+      "arrival": "02:30",
+      "stops": 0,
+      "arrivalNextDay": true,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
       "from": "ADE",
       "to": "JED",
       "date": "2026-12-25",
       "flightNo": "DH0200",
       "departure": "11:00",
       "arrival": "13:00",
+      "stops": 0,
+      "arrivalNextDay": false,
+      "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
+      "sourceUrl": "https://fly-aden.com/"
+    },
+    {
+      "carrier": "aden",
+      "from": "ADE",
+      "to": "JED",
+      "date": "2026-12-26",
+      "flightNo": "DH0200",
+      "departure": "10:00",
+      "arrival": "12:00",
       "stops": 0,
       "arrivalNextDay": false,
       "sourceLabel": "طيران عدن — الجدول الرسمي المنشور",
